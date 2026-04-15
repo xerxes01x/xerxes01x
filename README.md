@@ -2,7 +2,7 @@
 
 Computer Science Engineering student focused on building practical systems in backend development, developer tools, and applied AI.
 
-I love in making ideas into working software — whether it’s a monitoring tool, a code analysis system, or an AI-powered application.
+I love making ideas into working software — whether it’s a monitoring tool, a code analysis system, or an AI-powered application.
 
 ---
 
